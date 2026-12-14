@@ -1,0 +1,4 @@
+created_at,name,email,phone,whatsapp_reminders,slot_utc,platform,addons,total_gbp,upsell,status,link
+2026-12-01T10:00:00Z,Test Client,test@example.com,+44 7700 900111,yes,2026-12-20T18:00:00Z,Google Meet,labs,105,yes,,https://meet.google.com/aaa-bbbb-ccc
+2026-11-02T09:00:00Z,"Smith, Jo",jo@example.com,+44 7700 900222,no,2026-11-10T10:00:00Z,Zoom,base,85,no,completed,https://zoom.us/j/1
+2026-11-03T09:00:00Z,Test Client,test@example.com,+44 7700 900111,yes,2026-11-12T14:00:00Z,Zoom,labs+summary,120,no,no-show,

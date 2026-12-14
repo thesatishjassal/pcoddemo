@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Clinic CRM</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#3a2238" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+
+  <!-- PIN lock (only shown once a PIN is set in Settings) -->
+  <div class="lock" data-lock hidden>
+    <div class="app-bar__mark" data-f="expert.initials">PS</div>
+    <h1 class="lock__title">Enter your PIN</h1>
+    <p class="lock__sub" data-lock-sub>To open your clinic dashboard</p>
+    <div class="lock__dots" data-lock-dots aria-live="polite"></div>
+    <div class="lock__pad" data-lock-pad></div>
+  </div>
+
+  <div class="app">
+    <nav class="tabbar" aria-label="Main">
+      <div class="tabbar__brand"><span class="app-bar__mark" data-f="expert.initials">PS</span><span data-f="expert.practice">Clinic</span></div>
+      <a class="tabbar__item" href="#today" data-tab="today"><span class="tabbar__icon" data-icon="home"></span><span>Today</span></a>
+      <a class="tabbar__item" href="#sessions" data-tab="sessions"><span class="tabbar__icon" data-icon="calendar"></span><span>Sessions</span></a>
+      <a class="tabbar__item" href="#clients" data-tab="clients"><span class="tabbar__icon" data-icon="users"></span><span>Clients</span></a>
+      <a class="tabbar__item" href="#payments" data-tab="payments"><span class="tabbar__icon" data-icon="card"></span><span>Payments</span></a>
+      <a class="tabbar__item" href="#reports" data-tab="reports"><span class="tabbar__icon" data-icon="chart"></span><span>Reports</span></a>
+    </nav>
+
+    <header class="app-bar">
+      <span class="app-bar__mark" data-f="expert.initials">PS</span>
+      <div class="app-bar__text">
+        <div class="app-bar__title" data-bar-title>Today</div>
+        <span class="app-bar__sub" data-bar-sub></span>
+      </div>
+      <button class="app-bar__btn" type="button" data-refresh aria-label="Refresh data"><span data-icon="refresh"></span></button>
+      <a class="app-bar__btn" href="#settings" aria-label="Settings"><span data-icon="settings"></span></a>
+    </header>
+
+    <main class="app__main" id="view" tabindex="-1"></main>
+  </div>
+
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-title">
+    <div class="sheet__handle"></div>
+    <div class="sheet__head">
+      <h2 class="sheet__title" id="sheet-title" data-sheet-title></h2>
+      <button class="sheet__close" type="button" data-sheet-close aria-label="Close">×</button>
+    </div>
+    <div class="sheet__body" data-sheet-body></div>
+  </dialog>
+
+  <div class="toast" role="status" data-toast></div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
