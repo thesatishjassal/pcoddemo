@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book your PCOS Clarity Session · Checkout</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <span class="site-header__mark" data-f="expert.initials">PS</span>
+        <span class="site-header__name"><span data-f="expert.name">Dr Priya Sharma</span><small data-f="expert.practice">PCOS Nutrition Clinic</small></span>
+      </a>
+      <span class="site-header__secure">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+        Secure checkout
+      </span>
+    </div>
+  </header>
+
+  <main class="checkout">
+    <div class="container checkout__grid">
+      <div class="checkout__main">
+
+        <ol class="progress" aria-label="Booking steps">
+          <li class="progress__step progress__step--active" data-progress="1"><span class="progress__num">1</span><span class="progress__label">Time</span></li>
+          <li class="progress__step" data-progress="2"><span class="progress__num">2</span><span class="progress__label">Your details</span></li>
+          <li class="progress__step" data-progress="3"><span class="progress__num">3</span><span class="progress__label">Extras and pay</span></li>
+        </ol>
+
+        <!-- ---------- STEP 1: TIME ---------- -->
+        <form class="panel panel--enter" data-step="1" novalidate>
+          <h1 class="panel__title" tabindex="-1">Choose a <em>time.</em></h1>
+          <p class="panel__sub">All times are UK time (London). Sessions last 60 minutes.</p>
+
+          <div class="panel__group">
+            <div class="panel__label" id="days-label">Day <small data-month></small></div>
+            <div class="date-picker" role="group" aria-labelledby="days-label" data-days></div>
+          </div>
+
+          <div class="panel__group">
+            <div class="panel__label" id="slots-label">Time <small data-day-label>Pick a day first</small></div>
+            <div class="slot-grid" role="group" aria-labelledby="slots-label" data-slots></div>
+          </div>
+
+          <fieldset class="panel__group panel__fieldset">
+            <legend class="panel__label">Video call</legend>
+            <div class="choice" data-platforms></div>
+          </fieldset>
+
+          <p class="panel__error" role="alert" data-error></p>
+          <div class="panel__nav">
+            <a class="panel__back" href="index.html">← Back</a>
+            <button class="btn" type="submit">Continue <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </form>
+
+        <!-- ---------- STEP 2: DETAILS ---------- -->
+        <form class="panel" data-step="2" novalidate hidden>
+          <h2 class="panel__title" tabindex="-1">Your <em>details.</em></h2>
+          <p class="panel__sub">We'll send your confirmation and video link here.</p>
+
+          <div class="field-grid">
+            <div class="field" data-field="name">
+              <label class="field__label" for="f-name">Full name</label>
+              <input class="field__input" id="f-name" name="name" autocomplete="name" required />
+              <span class="field__error" data-err="name"></span>
+            </div>
+            <div class="field" data-field="email">
+              <label class="field__label" for="f-email">Email</label>
+              <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" required />
+              <span class="field__error" data-err="email"></span>
+            </div>
+            <div class="field field--full" data-field="phone">
+              <label class="field__label" for="f-phone">WhatsApp number <small>(optional)</small></label>
+              <input class="field__input" id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+44 7700 900123" />
+              <span class="field__hint">Only used for your reminder. Never shared.</span>
+              <span class="field__error" data-err="phone"></span>
+            </div>
+          </div>
+
+          <div class="panel__group">
+            <div class="panel__label">Reminders</div>
+            <label class="check check--locked">
+              <input class="check__box" type="checkbox" checked disabled />
+              <span class="check__text"><b>Email reminders</b><small>24 hours and 1 hour before, with your link.</small></span>
+            </label>
+            <label class="check">
+              <input class="check__box" type="checkbox" name="whatsapp" />
+              <span class="check__text"><b>Also remind me on WhatsApp</b><small>One message 2 hours before. Reply STOP any time.</small></span>
+            </label>
+          </div>
+
+          <p class="panel__error" role="alert" data-error></p>
+          <div class="panel__nav">
+            <button class="panel__back" type="button" data-back>← Change time</button>
+            <button class="btn" type="submit">Continue <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </form>
+
+        <!-- ---------- STEP 3: EXTRAS + PAY ---------- -->
+        <form class="panel" data-step="3" novalidate hidden>
+          <h2 class="panel__title" tabindex="-1">Make the most of <em>it.</em></h2>
+          <p class="panel__sub">Optional extras. Tick any that would help.</p>
+
+          <div data-addons></div>
+
+          <div class="policy">
+            <b>Cancellation policy.</b>
+            <span data-f="policy.reschedule"></span>
+            <span data-f="policy.refund"></span>
+            <span data-f="policy.late"></span>
+          </div>
+
+          <div class="panel__group">
+            <label class="check check--plain">
+              <input class="check__box" type="checkbox" name="terms" />
+              <span class="check__text">I agree to the <a class="text-link" data-link="terms" href="#terms" target="_blank">terms</a> and cancellation policy, and understand this session doesn't replace medical care.</span>
+            </label>
+          </div>
+
+          <p class="panel__error" role="alert" data-error></p>
+          <button class="btn btn--rose btn--lg btn--block panel__pay" type="submit" data-pay>
+            Pay securely <span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="secure-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+            Secure payment by Stripe · Card, Apple Pay, Google Pay
+          </p>
+          <div class="panel__nav panel__nav--plain">
+            <button class="panel__back" type="button" data-back>← Change details</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ---------- ORDER SUMMARY ---------- -->
+      <aside class="summary" aria-label="Your booking">
+        <h2 class="summary__title">Your booking</h2>
+        <div class="summary__session">
+          <span class="screen__avatar" data-f="expert.initials">PS</span>
+          <div><b data-f="session.name">PCOS Clarity Session</b><small><span data-f="expert.name">Dr Priya Sharma</span> · 60 min</small></div>
+        </div>
+        <dl class="summary__rows" data-summary></dl>
+        <div class="summary__total"><span>Total today</span><b data-total>£85</b></div>
+        <ul class="summary__perks">
+          <li>Meet or Zoom link sent instantly</li>
+          <li>Email and WhatsApp reminders</li>
+          <li data-f="policy.reschedule">Free to reschedule up to 24 hours before</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer--light">
+    <div class="container">
+      <p class="site-footer__disclaimer">Nutrition and lifestyle support only. Not a substitute for medical care. If you feel unwell, contact your GP or NHS 111. In an emergency, call 999.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

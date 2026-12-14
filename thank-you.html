@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>You're booked · PCOS Clarity Session</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <div class="flow-bar">
+    <ol class="flow-bar__list" aria-label="Booking progress">
+      <li class="flow-bar__item flow-bar__item--done">✓ Session booked</li>
+      <li class="flow-bar__item flow-bar__item--done">✓ Offer</li>
+      <li class="flow-bar__item flow-bar__item--now" aria-current="step">Your booking</li>
+    </ol>
+  </div>
+
+  <main>
+    <section class="thanks" aria-labelledby="ty-title">
+      <div class="container">
+        <span class="upsell__ok">✓ Payment received</span>
+        <h1 class="thanks__title" id="ty-title"><span data-ty-name>You're booked.</span> <em>See you soon.</em></h1>
+        <p class="thanks__lead" data-ty-lead>Your confirmation, with your video link, is on its way to your inbox.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <article class="booking-card" data-booking-card hidden>
+        <div class="booking-card__date" aria-hidden="true">
+          <span class="booking-card__dow" data-b="dow">Tue</span>
+          <span class="booking-card__day" data-b="day">13</span>
+          <span class="booking-card__month" data-b="month">Jan</span>
+        </div>
+        <div>
+          <h2 class="booking-card__title" data-f="session.name">PCOS Clarity Session</h2>
+          <div class="booking-card__meta">
+            <span data-b="when">Tuesday 13 January, 6:00pm (UK)</span>
+            <span>60 minutes</span>
+            <span data-b="platform">Google Meet</span>
+          </div>
+          <div class="booking-card__extras" data-b="extras"></div>
+        </div>
+        <div class="booking-card__actions">
+          <a class="btn" href="#" target="_blank" rel="noopener" data-gcal>Add to Google Calendar</a>
+          <a class="btn btn--ghost" href="#" download="pcos-session.ics" data-ics>Apple / Outlook</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="section" aria-label="Next steps">
+      <div class="container">
+        <div class="thanks-grid">
+          <div class="thanks-box" data-reveal>
+            <h2 class="thanks-box__title">What happens next</h2>
+            <ol class="timeline" data-timeline></ol>
+          </div>
+          <div class="thanks-box" data-reveal style="--d:1">
+            <h2 class="thanks-box__title">Before your session</h2>
+            <ul class="prep-list" data-prep></ul>
+          </div>
+        </div>
+
+        <p class="help-strip">
+          <span><span data-f="policy.reschedule"></span> Just reply to your confirmation email.</span>
+          <span>Questions? <a data-mail href="mailto:hello@example.co.uk" data-f="expert.email">hello@example.co.uk</a> · <a data-wa href="#" target="_blank" rel="noopener">WhatsApp</a></span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--light">
+    <div class="container">
+      <p class="site-footer__disclaimer">Nutrition and lifestyle support only. Not a substitute for medical care. If you feel unwell, contact your GP or NHS 111. In an emergency, call 999.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/thank-you.js"></script>
+</body>
+</html>

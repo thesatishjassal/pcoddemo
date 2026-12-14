@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>One more thing · PCOS Clarity Session</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <div class="flow-bar">
+    <ol class="flow-bar__list" aria-label="Booking progress">
+      <li class="flow-bar__item flow-bar__item--done">✓ Session booked</li>
+      <li class="flow-bar__item flow-bar__item--now" aria-current="step">One-time offer</li>
+      <li class="flow-bar__item">Your booking</li>
+    </ol>
+  </div>
+
+  <main class="container upsell">
+    <span class="upsell__ok" data-booked>✓ Your session is booked</span>
+    <h1 class="upsell__title"><span data-greeting>Thank you.</span> <em>One more thing.</em></h1>
+    <p class="upsell__lead">Your confirmation and video link are on their way to your inbox. Before you go, this offer is only shown once.</p>
+
+    <section class="upsell__card" aria-labelledby="up-title">
+      <span class="upsell__eyebrow" data-f="upsell.eyebrow">One-time offer</span>
+      <h2 class="upsell__card-title" id="up-title" data-f="upsell.title">Want your plan turned into a 7-day meal plan?</h2>
+      <p class="upsell__card-lead" data-f="upsell.lead"></p>
+      <ul class="upsell__list" data-upsell-list></ul>
+      <div class="upsell__price">
+        <b data-f="upsell.price|money">£24</b>
+        <span>one-time · secure payment by Stripe</span>
+      </div>
+      <div class="upsell__actions">
+        <button class="btn btn--ok btn--lg btn--block" type="button" data-yes>
+          <span data-f="upsell.yes">Yes, add my 7-day meal plan</span> <span class="btn__arrow" aria-hidden="true">→</span>
+        </button>
+        <a class="upsell__no text-link" href="thank-you.html" data-no><span data-f="upsell.no">No thanks, show me my booking</span></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/offer.js"></script>
+</body>
+</html>
